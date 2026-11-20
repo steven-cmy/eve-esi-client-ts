@@ -27,7 +27,7 @@ const configuration = new Configuration();
 const apiInstance = new ParagonHubApi(configuration);
 
 let characterId: number; //The ID of the character whose listings to return (default to undefined)
-let xCompatibilityDate: '2026-08-18'; //The compatibility date for the request. (default to undefined)
+let xCompatibilityDate: '2026-11-19'; //The compatibility date for the request. (default to undefined)
 let after: string; //Return records from after this cursor (mutual exclusive with \'before\'). \'0\' to start from the beginning. (optional) (default to undefined)
 let before: string; //Return records from before this cursor (mutual exclusive with \'after\'). \'0\' to start from the end. (optional) (default to undefined)
 let limit: number; //The amount of records to retrieve per request. (optional) (default to 10)
@@ -54,7 +54,7 @@ const { status, data } = await apiInstance.getCharactersParagonHubSkinr(
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
 | **characterId** | **number** | The ID of the character whose listings to return | defaults to undefined|
-| **xCompatibilityDate** | [**&#39;2026-08-18&#39;**]**Array<&#39;2026-08-18&#39;>** | The compatibility date for the request. | defaults to undefined|
+| **xCompatibilityDate** | [**&#39;2026-11-19&#39;**]**Array<&#39;2026-11-19&#39;>** | The compatibility date for the request. | defaults to undefined|
 | **after** | [**string**] | Return records from after this cursor (mutual exclusive with \&#39;before\&#39;). \&#39;0\&#39; to start from the beginning. | (optional) defaults to undefined|
 | **before** | [**string**] | Return records from before this cursor (mutual exclusive with \&#39;after\&#39;). \&#39;0\&#39; to start from the end. | (optional) defaults to undefined|
 | **limit** | [**number**] | The amount of records to retrieve per request. | (optional) defaults to 10|
@@ -102,7 +102,7 @@ import {
 const configuration = new Configuration();
 const apiInstance = new ParagonHubApi(configuration);
 
-let xCompatibilityDate: '2026-08-18'; //The compatibility date for the request. (default to undefined)
+let xCompatibilityDate: '2026-11-19'; //The compatibility date for the request. (default to undefined)
 let after: string; //Return records from after this cursor (mutual exclusive with \'before\'). \'0\' to start from the beginning. (optional) (default to undefined)
 let before: string; //Return records from before this cursor (mutual exclusive with \'after\'). \'0\' to start from the end. (optional) (default to undefined)
 let limit: number; //The amount of records to retrieve per request. (optional) (default to 10)
@@ -127,7 +127,7 @@ const { status, data } = await apiInstance.getParagonHubSkinr(
 
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
-| **xCompatibilityDate** | [**&#39;2026-08-18&#39;**]**Array<&#39;2026-08-18&#39;>** | The compatibility date for the request. | defaults to undefined|
+| **xCompatibilityDate** | [**&#39;2026-11-19&#39;**]**Array<&#39;2026-11-19&#39;>** | The compatibility date for the request. | defaults to undefined|
 | **after** | [**string**] | Return records from after this cursor (mutual exclusive with \&#39;before\&#39;). \&#39;0\&#39; to start from the beginning. | (optional) defaults to undefined|
 | **before** | [**string**] | Return records from before this cursor (mutual exclusive with \&#39;after\&#39;). \&#39;0\&#39; to start from the end. | (optional) defaults to undefined|
 | **limit** | [**number**] | The amount of records to retrieve per request. | (optional) defaults to 10|
@@ -176,7 +176,7 @@ const configuration = new Configuration();
 const apiInstance = new ParagonHubApi(configuration);
 
 let allianceId: number; //The ID of the alliance the listings are targeted at (default to undefined)
-let xCompatibilityDate: '2026-08-18'; //The compatibility date for the request. (default to undefined)
+let xCompatibilityDate: '2026-11-19'; //The compatibility date for the request. (default to undefined)
 let after: string; //Return records from after this cursor (mutual exclusive with \'before\'). \'0\' to start from the beginning. (optional) (default to undefined)
 let before: string; //Return records from before this cursor (mutual exclusive with \'after\'). \'0\' to start from the end. (optional) (default to undefined)
 let limit: number; //The amount of records to retrieve per request. (optional) (default to 10)
@@ -203,7 +203,7 @@ const { status, data } = await apiInstance.getParagonHubSkinrAlliances(
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
 | **allianceId** | **number** | The ID of the alliance the listings are targeted at | defaults to undefined|
-| **xCompatibilityDate** | [**&#39;2026-08-18&#39;**]**Array<&#39;2026-08-18&#39;>** | The compatibility date for the request. | defaults to undefined|
+| **xCompatibilityDate** | [**&#39;2026-11-19&#39;**]**Array<&#39;2026-11-19&#39;>** | The compatibility date for the request. | defaults to undefined|
 | **after** | [**string**] | Return records from after this cursor (mutual exclusive with \&#39;before\&#39;). \&#39;0\&#39; to start from the beginning. | (optional) defaults to undefined|
 | **before** | [**string**] | Return records from before this cursor (mutual exclusive with \&#39;after\&#39;). \&#39;0\&#39; to start from the end. | (optional) defaults to undefined|
 | **limit** | [**number**] | The amount of records to retrieve per request. | (optional) defaults to 10|
@@ -252,7 +252,7 @@ const configuration = new Configuration();
 const apiInstance = new ParagonHubApi(configuration);
 
 let characterId: number; //The ID of the character the listings are targeted at (default to undefined)
-let xCompatibilityDate: '2026-08-18'; //The compatibility date for the request. (default to undefined)
+let xCompatibilityDate: '2026-11-19'; //The compatibility date for the request. (default to undefined)
 let after: string; //Return records from after this cursor (mutual exclusive with \'before\'). \'0\' to start from the beginning. (optional) (default to undefined)
 let before: string; //Return records from before this cursor (mutual exclusive with \'after\'). \'0\' to start from the end. (optional) (default to undefined)
 let limit: number; //The amount of records to retrieve per request. (optional) (default to 10)
@@ -279,7 +279,7 @@ const { status, data } = await apiInstance.getParagonHubSkinrCharacters(
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
 | **characterId** | **number** | The ID of the character the listings are targeted at | defaults to undefined|
-| **xCompatibilityDate** | [**&#39;2026-08-18&#39;**]**Array<&#39;2026-08-18&#39;>** | The compatibility date for the request. | defaults to undefined|
+| **xCompatibilityDate** | [**&#39;2026-11-19&#39;**]**Array<&#39;2026-11-19&#39;>** | The compatibility date for the request. | defaults to undefined|
 | **after** | [**string**] | Return records from after this cursor (mutual exclusive with \&#39;before\&#39;). \&#39;0\&#39; to start from the beginning. | (optional) defaults to undefined|
 | **before** | [**string**] | Return records from before this cursor (mutual exclusive with \&#39;after\&#39;). \&#39;0\&#39; to start from the end. | (optional) defaults to undefined|
 | **limit** | [**number**] | The amount of records to retrieve per request. | (optional) defaults to 10|
@@ -328,7 +328,7 @@ const configuration = new Configuration();
 const apiInstance = new ParagonHubApi(configuration);
 
 let corporationId: number; //The ID of the corporation the listings are targeted at (default to undefined)
-let xCompatibilityDate: '2026-08-18'; //The compatibility date for the request. (default to undefined)
+let xCompatibilityDate: '2026-11-19'; //The compatibility date for the request. (default to undefined)
 let after: string; //Return records from after this cursor (mutual exclusive with \'before\'). \'0\' to start from the beginning. (optional) (default to undefined)
 let before: string; //Return records from before this cursor (mutual exclusive with \'after\'). \'0\' to start from the end. (optional) (default to undefined)
 let limit: number; //The amount of records to retrieve per request. (optional) (default to 10)
@@ -355,7 +355,7 @@ const { status, data } = await apiInstance.getParagonHubSkinrCorporations(
 |Name | Type | Description  | Notes|
 |------------- | ------------- | ------------- | -------------|
 | **corporationId** | **number** | The ID of the corporation the listings are targeted at | defaults to undefined|
-| **xCompatibilityDate** | [**&#39;2026-08-18&#39;**]**Array<&#39;2026-08-18&#39;>** | The compatibility date for the request. | defaults to undefined|
+| **xCompatibilityDate** | [**&#39;2026-11-19&#39;**]**Array<&#39;2026-11-19&#39;>** | The compatibility date for the request. | defaults to undefined|
 | **after** | [**string**] | Return records from after this cursor (mutual exclusive with \&#39;before\&#39;). \&#39;0\&#39; to start from the beginning. | (optional) defaults to undefined|
 | **before** | [**string**] | Return records from before this cursor (mutual exclusive with \&#39;after\&#39;). \&#39;0\&#39; to start from the end. | (optional) defaults to undefined|
 | **limit** | [**number**] | The amount of records to retrieve per request. | (optional) defaults to 10|

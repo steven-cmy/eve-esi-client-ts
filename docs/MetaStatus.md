@@ -5,7 +5,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**routes** | [**Array&lt;MetaStatusRoutestatus&gt;**](MetaStatusRoutestatus.md) | List of all API routes and their health status | [default to undefined]
+**routes** | [**Array&lt;MetaStatusRoute&gt;**](MetaStatusRoute.md) | List of all API routes and their health status | [default to undefined]
 
 ## Example
 

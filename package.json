@@ -1,6 +1,6 @@
 {
   "name": "eve-esi-client-ts",
-  "version": "1.1.42",
+  "version": "1.1.43",
   "description": "OpenAPI client for EVE Spring Inebriation(ESI) - tranquility",
   "author": "Archangel's Echo",
   "repository": {
@@ -28,6 +28,6 @@
   },
   "devDependencies": {
     "@types/node": "12.11.5 - 12.20.42",
-    "typescript": "^5.9.3"
+    "typescript": "^6.0.3"
   }
 }
